@@ -1,0 +1,33 @@
+# Entornos virtuales de Python
+.venv/
+venv/
+env/
+ENV/
+bin/
+lib/
+include/
+pip-selfcheck.json
+
+# Archivos de cache de Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Archivos de configuracion del sistema
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Archivos temporales y de desarrollo de la IDE
+.gemini/
+.agents/
+.system_generated/
+*.log
+
+# Archivos de exportacion 3D autogenerados
+exports/
